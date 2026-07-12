@@ -1,6 +1,6 @@
 # Computer Graphics Final Project
 ## Demo 影片
-[![](https://img.youtube.com/vi/OSIZY8lBMFU/default.jpg)](https://studio.youtube.com/video/4fRjob40aaU/edit)
+[![](img width="706" height="542" alt="image" src="https://github.com/user-attachments/assets/4a4eb304-6634-4e50-81e6-5452d5656cc5)](https://studio.youtube.com/video/4fRjob40aaU/edit)
 ## Introduction
 本程式使用OpenGL實現一個太空船遊戲，遊戲初始如下
 - 生命值: 3
