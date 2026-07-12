@@ -1,7 +1,6 @@
 # Computer Graphics Final Project
 ## Demo 影片
 [![](https://img.youtube.com/vi/4fRjob40aaU/0.jpg)](https://www.youtube.com/watch?v=4fRjob40aaU)
-https://www.youtube.com/watch?v=PI0Lzg3eVYY
 
 ## Introduction
 本程式使用OpenGL實現一個太空船遊戲，遊戲初始如下
